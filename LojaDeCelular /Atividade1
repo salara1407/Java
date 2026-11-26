@@ -1,0 +1,28 @@
+package avaliacaoLara;
+
+public enum CategoriaProdutoEnum {
+
+	/*
+	 * Crie a enumeração CategoriaProdutoEnum contendo os itens e seus limites de
+	 * estoque por exposição: ● SMARTPHONE (quantidade máxima permitida em
+	 * exposição: 10 unidades) ● NOTEBOOK (quantidade máxima permitida em exposição:
+	 * 5 unidades) ● PERIFERICO (quantidade máxima permitida em exposição: 15
+	 * unidades) ● Atributo: quantidadeMaximaExposicao Integer, privado e passado
+	 * via construtor da enumeração, com seu respectivo getter).
+	 */
+
+	SMARTPHONE(10), NOTEBOOK(5), PERIFERICO(15);
+
+	/* Declarar PRIMEIRO as constantes depois os limitador */
+
+	private Integer quantidadeMaximaExposicao;
+
+	CategoriaProdutoEnum(Integer quantidadeMaximaExposicao) {
+		this.quantidadeMaximaExposicao = quantidadeMaximaExposicao;
+	}
+
+	public Integer getQuantidadeMaximaExposicao() {
+		return quantidadeMaximaExposicao;
+	}
+
+}
